@@ -95,3 +95,16 @@ Run the resulting executable:
 ```bash
 ./deep_copy_example
 ```
+
+
+
+## Course
+
+Beginning C++ Programming - From Beginner to Beyond
+https://www.udemy.com/course/beginning-c-plus-plus-programming
+
+
+
+## Additional Information
+
+This Readme file was generated using OpenAI ChatGPT 6.
